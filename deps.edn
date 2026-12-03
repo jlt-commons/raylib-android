@@ -57,8 +57,8 @@
   ;; Its own :jolt/native is {:name "libc (POSIX sockets)" :process true},
   ;; which is the right shape here too: :process true resolves against the
   ;; already-loaded image, and on Android that is Bionic's libc inside the app.
-  :cider {:extra-deps {io.github.jolt-lang/nrepl {:git/tag "v0.1.1"
-                                                  :git/sha "9cc45ac"}}}}
+  :cider {:extra-deps {io.github.jolt-lang/nrepl {:git/tag "v0.4.6"
+                                                  :git/sha "29c92b7"}}}}
 
  :tasks
  {;; the pinned raylib source tree the APK's CMake compiles. Downloads once.
