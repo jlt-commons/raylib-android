@@ -24,7 +24,7 @@ on:
 # candidate release before it lands anywhere. Matches deps.edn's own
 # :jolt/min-version floor.
 env:
-  JOLT_VERSION: ${{ inputs.jolt-version || '0.8.36' }}
+  JOLT_VERSION: ${{ inputs.jolt-version || '0.8.37' }}
 
 jobs:
   test:
